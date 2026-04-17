@@ -1,21 +1,32 @@
-// Simple Scrollspy to highlight Nav items based on scroll position
-window.addEventListener('scroll', () => {
-  const sections = document.querySelectorAll('main > div, main > section');
-  const navItems = document.querySelectorAll('.nav-item');
-  
-  let current = "";
-  sections.forEach(section => {
-    const sectionTop = section.offsetTop;
-    // Offset calculation for active state trigger
-    if (pageYOffset >= sectionTop - 150) {
-      current = section.getAttribute('id');
-    }
-  });
+document.addEventListener('DOMContentLoaded', () => {
+    const projectCards = document.querySelectorAll('.project-card');
 
-  navItems.forEach(item => {
-    item.classList.remove('active');
-    if (item.getAttribute('href').includes(current)) {
-      item.classList.add('active');
-    }
-  });
+    projectCards.forEach(card => {
+        const img = card.querySelector('.project-media');
+        if (!img) return;
+
+        const staticSrc = img.src;
+        const gifSrc = img.getAttribute('data-gif');
+
+        if (gifSrc) {
+            card.addEventListener('mouseenter', () => {
+                img.src = gifSrc;
+            });
+
+            card.addEventListener('mouseleave', () => {
+                img.src = staticSrc;
+            });
+        }
+    });
+
+    // Page fade-in
+    document.body.style.opacity = '0';
+    document.body.style.transition = 'opacity 0.6s ease';
+    requestAnimationFrame(() => {
+        document.body.style.opacity = '1';
+    });
 });
+
+function openPDF() {
+    window.open('Media/qea3_final_dft-3.pdf', 'PDFWindow', 'width=800,height=1000');
+}

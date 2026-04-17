@@ -3,125 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samuel Bloom — Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <title>Samuel Bloom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <header class="sidebar">
-            <div class="sidebar-top">
-                <h1 class="name">SAMUEL<br>BLOOM</h1>
-                <h2 class="tagline">ELECTRICAL AND COMPUTER ENGINEER</h2>
-                <p class="bio">
-                    I am an ECE student at Olin College of Engineering. I specialize in embedded systems programming and hardware applications. In my spare time, I'm usually drinking coffee, playing music, or working on a personal project.
-                </p>
-            </div>
-
-            <div class="sidebar-bottom">
-                <div class="link-group">
-                    <span class="mini-label">SOCIAL</span>
-                    <a href="https://github.com/bloomuel" target="_blank" class="nav-link">GitHub</a>
-                    <a href="https://www.linkedin.com/in/bloom-samuel/" target="_blank" class="nav-link">LinkedIn</a>
-                </div>
-                <div class="link-group">
-                    <span class="mini-label">CONTACT</span>
-                    <a href="mailto:sbloom@olin.edu" class="nav-link">Email</a>
-                </div>
-                <div class="link-group">
-                    <span class="mini-label">OTHER</span>
-                    <a href="Media/Resume.pdf?v=2" target="_blank" class="nav-link">Resume</a>
+    <div class="main-wrapper">
+        <header class="hero">
+            <div class="header-top">
+                <h1 class="nav-name">samuel bloom</h1>
+                <div class="social-icons">
+                    <a href="Media/Resume.pdf" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/bloom-samuel/" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://github.com/bloomuel" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.042-1.416-4.042-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
                 </div>
             </div>
+            <p class="university">ece @ <span>olin college</span></p>
+            <p class="bio-text">I specialize in low-level programming and hardware applications. In my spare time, I like to drink coffee and play piano.</p>
         </header>
 
-        <main class="content">
-            <div class="project-list">
-                <a href="https://github.com/bloomuel/bitwise-audio" target="_blank" class="card-link">
-                    <div class="card">
-                        <img src="Media/bitwise.gif" alt="Bitwise Audio" class="hover-gif">
-                        <div class="card-content">
-                            <span class="label">AUDIO SIGNAL PROCESSING, C PROGRAMMING, SDL2, DATA VISUALIZATION</span>
-                            <h3>BITWISE AUDIO SYNTHESIZER</h3>
-                            <p>Real-time audio visualization and signal processing project exploring digital sound representation and bit manipulation.</p>
-                        </div>
+        <section class="section">
+            <h1 class="section-title">projects</h1>
+            <div class="project-grid">
+                
+                <a href="https://github.com/bloomuel/bitwise-audio" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/bitwise-static.png" data-gif="Media/bitwise.gif" class="project-media">
+                    </div>
+                    <div class="project-meta">
+                        <h3>BITWISE AUDIO SYNTHESIZER</h3>
+                        <p>Real-time audio visualization and signal processing project exploring digital sound representation and bit manipulation.</p>
                     </div>
                 </a>
 
-                <a href="https://github.com/bloomuel/pcb_planarity" target="_blank" class="card-link">
-                    <div class="card">
-                        <img src="Media/Planar K3_3 3D (animation).gif" alt="Planarity Testing" class="hover-gif">
-                        <div class="card-content">
-                            <span class="label">DISCRETE MATHEMATICS, PYTHON, NETWORKX, GRAPH THEORY</span>
-                            <h3>Embedded Planarity Testing for PCB Development</h3>
-                            <p>Utilizing Discrete Mathematics and Graph Theory to analyze planarity of graph and find possible routing for PCB traces.</p>
-                        </div>
+                <a href="https://bugates.github.io/PIE-Rubiks-Cube-Mural-Maker/" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/mario.png" class="project-media">
+                    </div>
+                    <div class="project-meta">
+                        <h3>Rubik’s Cube Mural Maker</h3>
+                        <p>A robotic Rubik's Cube mural system built to physically produce visual patterns through mechanical motion.</p>
                     </div>
                 </a>
 
-                <a href="https://github.com/bloomuel/sync-drive" target="_blank" class="card-link">
-                    <div class="card">
-                        <img src="Media/nodes.gif" alt="Sync-Drive" class="hover-gif">
-                        <div class="card-content">
-                            <span class="label">NETWORKS & PROTOCOLS, C PROGRAMMING, SOCKETS, IPV4/IVP6</span>
-                            <h3>SYNC-DRIVE</h3>
-                            <p>Developed with TCP network protocols and communication of varying file types over IPv4 and IPv6.</p>
-                        </div>
+                <a href="Media/Rocky_Project.pdf" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/rocky-picture.png" class="project-media">
+                    </div>
+                    <div class="project-meta">
+                        <h3>ROCKY</h3>
+                        <p>Balanced an inverted pendulum using Arduino-based control theory, analyzing system stability through zeros and poles.</p>
                     </div>
                 </a>
 
-                <a href="https://github.com/Rixhee/point_cloud_processing_GNN" target="_blank" class="card-link">
-                    <div class="card">
-                        <img src="Media/GNN_PC.png" alt="GNN Processing" class="hover-gif">
-                        <div class="card-content">
-                            <span class="label">GRAPH NEURAL NETWORKS, MACHINE LEARNING, LIDAR</span>
-                            <h3>Point Cloud Processing Through GNNs</h3>
-                            <p>Utilizing Graph Neural Networks for 3D spatial data processing and object classification.</p>
-                        </div>
+                <a href="https://github.com/bloomuel/pcb_planarity" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/static_image_planar.png" class="project-media contain-fit">
+                    </div>
+                    <div class="project-meta">
+                        <h3>Embedded Planarity Testing</h3>
+                        <p>Utilizing Discrete Mathematics and Graph Theory to analyze planarity of graphs for PCB trace routing.</p>
                     </div>
                 </a>
 
-                <div class="card" onclick="openPDF()">
-                    <img src="Media/ELPV-DATASET-IMAGE.jpg" alt="ELPV Detection" class="hover-gif">
-                    <div class="card-content">
-                        <span class="label">SIGNAL PROCESSING, PYTHON, FAST FOURIER TRANSFORM</span>
+                <a href="https://github.com/Rixhee/point_cloud_processing_GNN" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/GNN_PC.png" class="project-media">
+                    </div>
+                    <div class="project-meta">
+                        <h3>Point Cloud Processing Through GNNs</h3>
+                        <p>Utilizing Graph Neural Networks for 3D spatial data processing and object classification.</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/bloomuel/sync-drive" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/syncdriveimage.png" class="project-media">
+                    </div>
+                    <div class="project-meta">
+                        <h3>SYNC-DRIVE</h3>
+                        <p>Developed with TCP network protocols and communication of varying file types over IPv4 and IPv6.</p>
+                    </div>
+                </a>
+
+                <a href="Media/TDS.pdf" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/TDS.png" class="project-media">
+                    </div>
+                    <div class="project-meta">
+                        <h3>TDS REPORT</h3>
+                        <p>Developed a circuit to analyze the Total Dissolved Solids (TDS) content of drinking water throughout campus.</p>
+                    </div>
+                </a>
+
+                <div class="project-card" onclick="openPDF()">
+                    <div class="img-container">
+                        <img src="Media/ELPV-DATASET-IMAGE.jpg" class="project-media">
+                    </div>
+                    <div class="project-meta">
                         <h3>ELPV Defect Detection</h3>
                         <p>Utilized 2D Discrete Fourier transform (DFT) to analyze the defects found in solar panel cells.</p>
                     </div>
                 </div>
 
-                <a href="https://bugates.github.io/PIE-Rubiks-Cube-Mural-Maker/" target="_blank" class="card-link">
-                    <div class="card rubiks-mural">
-                        <img src="Media/mario.png" alt="Rubiks Mural" class="hover-gif">
-                        <div class="card-content">
-                            <span class="label">ROBOTICS & MECHATRONICS</span>
-                            <h3>Rubik’s Cube Mural Maker</h3>
-                            <p>A robotic Rubik’s Cube mural system built to physically produce visual patterns through coordinated mechanical motion.</p>
-                        </div>
+                <a href="https://github.com/olincollege/RushHour" target="_blank" class="project-card">
+                    <div class="img-container">
+                        <img src="Media/rush_hour.png" class="project-media van-fit">
                     </div>
-                </a>
-
-                <a href="https://github.com/olincollege/RushHour" target="_blank" class="card-link">
-                    <div class="card">
-                        <img src="Media/rush_hour.png" alt="Rush Hour" class="hover-gif">
-                        <div class="card-content">
-                            <span class="label">PYTHON, SOFTWARE ARCHITECTURE, GAME DEVELOPMENT</span>
-                            <h3>RUSH HOUR</h3>
-                            <p>Developed the board game Rush Hour in Python using Model-View-Controller (MVC) protocol.</p>
-                        </div>
+                    <div class="project-meta">
+                        <h3>RUSH HOUR</h3>
+                        <p>Developed the board game Rush Hour in Python using Model-View-Controller (MVC) protocol.</p>
                     </div>
                 </a>
 
             </div>
-        </main>
+        </section>
     </div>
 
-    <script>
-        function openPDF() {
-            window.open('Media/qea3_final_dft-3.pdf', 'PDFWindow', 'width=800,height=1000');
-        }
-    </script>
-
+    <script src="script.js"></script>
 </body>
 </html>
