@@ -19,38 +19,33 @@ body {
     padding: 100px 24px;
 }
 
-/* Header */
 .header-top { display: flex; justify-content: space-between; align-items: center; }
 .nav-name { font-size: 18px; font-weight: 500; margin: 0; text-transform: lowercase; }
 
 .social-icons { display: flex; gap: 20px; align-items: center; }
-.social-icons a { 
-    color: var(--text-main); 
-    transition: opacity 0.2s; 
-    display: flex; /* Helps center the SVG icons */
-}
+.social-icons a { color: var(--text-main); transition: opacity 0.2s; display: flex; }
 .social-icons a:hover { opacity: 0.5; }
 
 .university { font-size: 16px; margin: 8px 0 24px 0; }
 .university span { border-bottom: 1px solid var(--border); }
 
-/* Reduced margin to pull projects up slightly */
 .bio-text { 
     color: var(--text-sub); 
     font-size: 15px; 
     max-width: 500px; 
-    margin-bottom: 45px; /* Reduced from 60px */
+    margin-bottom: 35px; /* Reduced to pull projects up */
     line-height: 1.6; 
 }
 
-/* Projects */
 .section-title { 
     font-size: 14px; 
     font-weight: 600; 
     margin-bottom: 24px; 
-    color: #ffffff; /* Changed this from var(--text-sub) to white */
+    color: #ffffff; /* Explicitly white word 'projects' */
     text-transform: lowercase; 
-}.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 24px; }
+}
+
+.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 24px; }
 .project-card { text-decoration: none; color: inherit; display: block; cursor: pointer; }
 
 .img-container {
@@ -74,7 +69,6 @@ body {
     transition: opacity 0.3s ease;
 }
 
-/* Sizing for the Van and PCB Planarity */
 .van-fit, .contain-fit {
     object-fit: contain !important;
     max-width: 85%;
